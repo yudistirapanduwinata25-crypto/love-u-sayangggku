@@ -61,7 +61,7 @@ a {
             rgba(23, 17, 14, .55),
             rgba(23, 17, 14, .92)
         ),
-        url("images/foto-2.webp") center/cover no-repeat;
+        url("foto-2.webp") center/cover no-repeat;
 }
 
 .hero-overlay {
